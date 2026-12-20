@@ -979,7 +979,7 @@ function updateLivePreview() {
   const bg = $('backgroundColor').value || '#ffffff';
   const mode = $('themeMode').value || 'light';
   const ann = $('browserAnnouncement').value.trim();
-  const logo = $('logoUrl').value.trim() || cloudConfig.logoUrl || 'https://raw.githubusercontent.com/satyammaurya8320-stack/satyam-os-android/main/app/src/main/assets/browser/satyam-brand-logo.webp';
+  const logo = $('logoUrl').value.trim() || cloudConfig.logoUrl || 'https://raw.githubusercontent.com/satyammaurya8320-stack/satyam-os-dashboard/main/assets/satyam-os-logo.png';
 
   const screen = $('previewScreen');
   const isDark = mode === 'dark';
@@ -1082,7 +1082,7 @@ function startRealtimeSync() {
     $('maintenanceMode').checked = !!c.maintenanceMode;
     $('maintenanceMessage').value = c.maintenanceMessage || '';
 
-    $('logoUrl').value = c.logoUrl || brand.logoUrl || 'https://raw.githubusercontent.com/satyammaurya8320-stack/satyam-os-android/main/app/src/main/assets/browser/satyam-brand-logo.webp';
+    $('logoUrl').value = c.logoUrl || brand.logoUrl || 'https://raw.githubusercontent.com/satyammaurya8320-stack/satyam-os-dashboard/main/assets/satyam-os-logo.png';
     $('appIconUrl').value = brand.appIconUrl || '';
     $('splashUrl').value = brand.splashUrl || '';
     $('brandBackgroundUrl').value = brand.backgroundUrl || '';

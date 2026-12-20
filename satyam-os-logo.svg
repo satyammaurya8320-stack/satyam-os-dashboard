@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="SATYAM OS">
-  <rect width="108" height="108" rx="24" fill="#050719"/>
-  <circle cx="54" cy="54" r="46" fill="#10234a"/>
-  <path fill="#00eaff" d="M72 31c-6-8-15-12-26-10-12 2-20 10-20 21 0 11 8 17 23 21l10 3c7 2 10 4 10 8 0 5-5 8-13 8-9 0-17-4-23-11L23 81c8 10 20 15 33 15 18 0 30-9 30-23 0-11-7-18-22-22l-12-4c-7-2-10-4-10-8 0-4 4-7 10-7 7 0 13 3 18 8z"/>
-  <circle cx="79" cy="19" r="5" fill="#fff"/>
-</svg>
